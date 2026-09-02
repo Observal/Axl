@@ -5,9 +5,6 @@
   "type": "module",
   "description": "Interactive terminal client for the Axl daemon",
   "license": "Apache-2.0",
-  "bin": {
-    "axl": "./dist/main.js"
-  },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -25,10 +22,9 @@
   "dependencies": {
     "@axl/ai": "workspace:*",
     "@axl/daemon": "workspace:*",
-    "@axl/extension-mcp": "workspace:*",
-    "@axl/extension-skills": "workspace:*",
-    "@axl/kernel": "workspace:*",
-    "@axl/protocol": "workspace:*",
-    "@axl/sandbox": "workspace:*"
+    "@axl/protocol": "workspace:*"
+  },
+  "devDependencies": {
+    "@axl/kernel": "workspace:*"
   }
 }
