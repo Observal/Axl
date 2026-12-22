@@ -291,6 +291,10 @@ reuse lint
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md), the [development guide](docs/DEVELOPMENT_GUIDE.md), and [AI_POLICY.md](AI_POLICY.md) first. Every commit needs a DCO `Signed-off-by` trailer. Also see [GOVERNANCE.md](GOVERNANCE.md), [SECURITY.md](SECURITY.md), and the [code of conduct](CODE_OF_CONDUCT.md).
 
+## Who builds Axl
+
+Axl is an open source project from the team behind [Factoriet](https://factoriet.io), a self-improving software factory.
+
 ## Mascot
 
 The axolotl is pixel art by [Dheirav](https://github.com/Dheirav). It reacts to what the session is doing in both the terminal and web clients. See [mascot art](docs/mascot/ART.md).
